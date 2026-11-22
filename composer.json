@@ -1,18 +1,17 @@
 {
 	"name" : "syncgw/mapi-bundle",
+	"type" : "syncgw-bundle",
 	"description" : "sync*gw MAPI (Messaging Application Programming Interface) bundle.",
-	"license" : "LGPL-3.0-or-later",
+	"homepage" : "https://github.com/syncgw/mapi-bundle",
+	"license" : "https://www.gnu.org/licenses/gpl-3.0.en.html",
 	"repositories" : [{
 			"type" : "composer",
 			"url" : "https://repo.packagist.org"
 		}
 	],
-	"type" : "syncgw-bundle",
-	"homepage" : "https://github.com/syncgw/mapi-bundle",
 	"authors" : [{
-			"name" : "Florian Däumling",
-			"homepage" : "https://github.com/toteph42",
-			"role" : "Developer"
+			"name" : "Florian Daeumling",
+			"role" : "Author"
 		}
 	],
 	"funding" : [{
@@ -20,6 +19,11 @@
 			"url" : "https://www.paypal.com/donate/?hosted_button_id=DS6VK49NAFHEQ"
 		}
 	],
+	"support" : {
+		"issues" : "https://github.com/syncgw/syncgw/issues",
+		"docs" : "https://github.com/syncgw/mapi-bundle",
+		"email" : "syncgw@wb28.de"
+	},
 	"require" : {
 		"php" : ">=8.1",
 		"syncgw/core-bundle" : "^9.20",
@@ -31,10 +35,5 @@
 		"psr-4" : {
 			"syncgw\\mapi\\" : "src/"
 		}
-	},
-	"support" : {
-		"issues" : "https://github.com/syncgw/syncgw/issues",
-		"source" : "https://github.com/syncgw/mapi-bundle",
-		"docs" : "https://github.com/syncgw/mapi-bundle"
 	}
 }

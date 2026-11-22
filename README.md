@@ -16,6 +16,7 @@ currently the results were poor. Due to the very poor documentation provided by 
 to find out the meaning of many fields. 
 
 ## Installation ##
+
 To install the **sync•gw MAPI bundle** please go to your web server base directory and enter
 
 ```bash
@@ -23,7 +24,8 @@ composer require syncgw/mapi-bundle
 ```
 
 ## License ##
-This plugin is released under the [GNU General Public License v3.0](./LICENSE).
+
+This software is released under the [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html).
 
 ## Donation ##
 
